@@ -1,0 +1,28 @@
+[package]
+name = "subover"
+version = "1.0.0"
+edition = "2021"
+authors = ["Security Researcher"]
+description = "Fast subdomain takeover vulnerability scanner for bug bounty hunters"
+repository = "https://github.com/Nonantiy/subover"
+license = "MIT"
+keywords = ["security", "subdomain", "takeover", "bugbounty", "scanner"]
+categories = ["command-line-utilities", "network-programming"]
+
+[dependencies]
+tokio = { version = "1.40", features = ["full"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls"] }
+trust-dns-resolver = "0.23"
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+colored = "2.1"
+indicatif = "0.17"
+futures = "0.3"
+anyhow = "1.0"
+regex = "1.10"
+url = "2.5"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+base64 = "0.22"
+uuid = { version = "1.10", features = ["v4"] }
